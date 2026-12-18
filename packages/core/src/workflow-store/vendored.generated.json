@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:22:12.560Z",
+  "generatedAt": "2026-12-18T04:21:45.042Z",
   "sources": {
     "openspec": {
       "repository": "https://github.com/Fission-AI/OpenSpec",
@@ -16,7 +16,7 @@
     "speckit": {
       "repository": "https://github.com/github/spec-kit",
       "ref": "main",
-      "commit": "3a826c9955458c7f76d9b330153a88ffd7854954",
+      "commit": "ef49c03881f773da55019f50bc41156a6334ec43",
       "license": "MIT"
     },
     "superpowers": {
