@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T04:32:04.670Z",
+  "generatedAt": "2026-12-31T04:23:20.643Z",
   "sources": {
     "openspec": {
       "repository": "https://github.com/Fission-AI/OpenSpec",
       "ref": "main",
-      "commit": "7c853de78c51fc31a2728296f38eae754b9798d5",
+      "commit": "44db134422e9a8e730e00a5c789a6b7d23a57027",
       "license": "MIT"
     },
     "solow": {
